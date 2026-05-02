@@ -206,7 +206,7 @@ def _parse_percentiles(arg):
 
 
 def _resolve_csv(template, sex):
-    return template.format(sex=SEX_DIR[sex])
+    return f"who-data/{template.format(sex=SEX_DIR[sex])}"
 
 
 def _name_prefix(config):
