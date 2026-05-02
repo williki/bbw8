@@ -1,0 +1,54 @@
+# Replace these placeholder values with your own measurements.
+# Dates: "DD Mon YYYY" with English month abbreviations (Jan, Feb, …).
+# weight: grams | length, circumference: centimetres
+#
+# To track multiple children, keep one file per child and pass it with -c:
+#   uv run main.py weight -c alice.toml
+#   uv run main.py weight -c bob.toml
+
+name = "Alice"
+sex = "girl"
+
+# 20 entries, gaps 1–5 days; typical newborn growth curve
+weight = [
+    {date = "01 Jan 2026", value = 3480},  # birth
+    {date = "04 Jan 2026", value = 3310},  # physiological weight loss
+    {date = "07 Jan 2026", value = 3380},  # regaining
+    {date = "11 Jan 2026", value = 3530},
+    {date = "15 Jan 2026", value = 3700},
+    {date = "19 Jan 2026", value = 3870},
+    {date = "23 Jan 2026", value = 4050},
+    {date = "27 Jan 2026", value = 4210},
+    {date = "31 Jan 2026", value = 4370},
+    {date = "04 Feb 2026", value = 4520},
+    {date = "08 Feb 2026", value = 4680},
+    {date = "13 Feb 2026", value = 4840},
+    {date = "17 Feb 2026", value = 4970},
+    {date = "21 Feb 2026", value = 5100},
+    {date = "26 Feb 2026", value = 5240},
+    {date = "02 Mar 2026", value = 5380},
+    {date = "07 Mar 2026", value = 5500},
+    {date = "11 Mar 2026", value = 5610},
+    {date = "15 Mar 2026", value = 5710},
+    {date = "20 Mar 2026", value = 5810},
+]
+
+length = [
+    {date = "01 Jan 2026", value = 50.0},
+    {date = "15 Jan 2026", value = 51.5},
+    {date = "31 Jan 2026", value = 53.5},
+    {date = "13 Feb 2026", value = 55.5},
+    {date = "26 Feb 2026", value = 57.0},
+    {date = "11 Mar 2026", value = 58.5},
+    {date = "20 Mar 2026", value = 59.5},
+]
+
+circumference = [
+    {date = "01 Jan 2026", value = 34.0},
+    {date = "15 Jan 2026", value = 35.5},
+    {date = "31 Jan 2026", value = 37.0},
+    {date = "13 Feb 2026", value = 38.5},
+    {date = "26 Feb 2026", value = 39.5},
+    {date = "11 Mar 2026", value = 40.5},
+    {date = "20 Mar 2026", value = 41.0},
+]

@@ -1,0 +1,17 @@
+[project]
+name = "BBW8"
+version = "0.3.0"
+description = "Plot and compare infant growth data against WHO data and save to a PNG"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "matplotlib>=3.10.7",
+    "mplcursors>=0.5",
+    "numpy>=2.3.4",
+    "scipy>=1.16.2",
+]
+
+[project.optional-dependencies]
+gtk = ["pygobject>=3.50"]
